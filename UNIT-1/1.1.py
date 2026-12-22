@@ -1,5 +1,5 @@
-# Name        : M Vedant Naidu
-# Roll Number : RU-25-10761
+# Name        : Om Mishra
+# Roll Number : RU-25-10930
 # Unit        : 1
 # Question    : 1.1 - Menu-Driven Number Theory & Pattern Suite
 
